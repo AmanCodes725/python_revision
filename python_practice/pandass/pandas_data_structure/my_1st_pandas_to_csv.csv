@@ -1,0 +1,6 @@
+english,python,maths,science,total,percantage,result,result_using_numpy,only pass result,grade,grade_using_numpy_select
+41,83,96,32,252,63.0,pass,pass,63.0,b,b
+16,76,76,91,259,64.75,pass,pass,64.75,b,b
+73,8,86,21,188,47.0,pass,pass,47.0,d,d
+23,35,48,38,144,36.0,fail,fail,fail,e,e
+44,50,64,40,198,49.5,pass,pass,49.5,d,d

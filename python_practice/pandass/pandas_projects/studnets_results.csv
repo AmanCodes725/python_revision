@@ -1,0 +1,11 @@
+student_id,students_name,maths,science,english,hindi,total,percantage,grade
+1,aman,45,71,82,48,246,61.5,c
+2,ravi,48,89,38,65,240,60.0,c
+3,rohan,65,89,26,83,263,65.75,c
+4,tushar,68,13,78,100,259,64.75,c
+5,raghav,68,59,73,89,289,72.25,b
+6,gaurav,10,66,10,50,136,34.0,f
+7,rajat,84,40,21,30,175,43.75,d
+8,rajkumar,22,88,81,20,211,52.75,d
+9,sagar,37,47,70,20,174,43.5,d
+10,rahul,88,89,80,15,272,68.0,c
